@@ -1,0 +1,266 @@
+Country Name,Code,Unemployment Rate
+Africa Eastern and Southern,AFE,nan
+Afghanistan,AFG,nan
+Africa Western and Central,AFW,nan
+Angola,AGO,16.77
+Albania,ALB,13.481
+Andorra,AND,nan
+Arab World,ARB,nan
+United Arab Emirates,ARE,nan
+Argentina,ARG,7.18
+Armenia,ARM,18.884
+American Samoa,ASM,nan
+Antigua and Barbuda,ATG,nan
+Australia,AUS,5.083
+Austria,AUT,4.637
+Azerbaijan,AZE,5.42
+Burundi,BDI,nan
+Belgium,BEL,7.14
+Benin,BEN,2.647
+Burkina Faso,BFA,nan
+Bangladesh,BGD,nan
+Bulgaria,BGR,11.26
+Bahrain,BHR,4.0
+"Bahamas, The",BHS,14.52
+Bosnia and Herzegovina,BIH,27.582
+Belarus,BLR,0.6
+Belize,BLZ,nan
+Bermuda,BMU,nan
+Bolivia,BOL,2.255
+Brazil,BRA,7.578
+Barbados,BRB,nan
+Brunei Darussalam,BRN,nan
+Bhutan,BTN,3.23
+Botswana,BWA,nan
+Central African Republic,CAF,nan
+Canada,CAN,7.637
+Central Europe and the Baltics,CEB,9.808862846627038
+Switzerland,CHE,4.409
+Channel Islands,CHI,nan
+Chile,CHL,7.277
+China,CHN,4.1
+Cote d'Ivoire,CIV,nan
+Cameroon,CMR,nan
+"Congo, Dem. Rep.",COD,nan
+"Congo, Rep.",COG,nan
+Colombia,COL,10.288
+Comoros,COM,nan
+Cabo Verde,CPV,nan
+Costa Rica,CRI,9.518
+Caribbean small states,CSS,nan
+Cuba,CUB,3.18
+Curacao,CUW,9.78
+Cayman Islands,CYM,6.78
+Cyprus,CYP,7.942
+Czechia,CZE,6.712
+Germany,DEU,5.967
+Djibouti,DJI,nan
+Dominica,DMA,nan
+Denmark,DNK,7.769
+Dominican Republic,DOM,6.087
+Algeria,DZA,9.96
+East Asia & Pacific (excluding high income),EAP,3.87505367889353
+Early-demographic dividend,EAR,nan
+East Asia & Pacific,EAS,3.9146977337610522
+Europe & Central Asia (excluding high income),ECA,8.795595789571758
+Europe & Central Asia,ECS,8.831174387055507
+Ecuador,ECU,3.458
+"Egypt, Arab Rep.",EGY,11.849
+Euro area,EMU,10.262207343741936
+Eritrea,ERI,nan
+Spain,ESP,21.391
+Estonia,EST,12.328
+Ethiopia,ETH,nan
+European Union,EUU,9.929708210944458
+Fragile and conflict affected situations,FCS,nan
+Finland,FIN,7.781
+Fiji,FJI,4.406
+France,FRA,9.228
+Faroe Islands,FRO,5.29
+"Micronesia, Fed. Sts.",FSM,nan
+Gabon,GAB,nan
+United Kingdom,GBR,8.195
+Georgia,GEO,19.632
+Ghana,GHA,nan
+Gibraltar,GIB,nan
+Guinea,GIN,nan
+"Gambia, The",GMB,nan
+Guinea-Bissau,GNB,nan
+Equatorial Guinea,GNQ,nan
+Greece,GRC,17.973
+Grenada,GRD,nan
+Greenland,GRL,9.4
+Guatemala,GTM,4.126
+Guam,GUM,13.3
+Guyana,GUY,nan
+High income,HIC,7.89154046696449
+"Hong Kong SAR, China",HKG,3.422
+Honduras,HND,4.475
+Heavily indebted poor countries (HIPC),HPC,nan
+Croatia,HRV,13.678
+Haiti,HTI,nan
+Hungary,HUN,11.029
+IBRD only,IBD,5.610899594480993
+IDA & IBRD total,IBT,nan
+IDA total,IDA,nan
+IDA blend,IDB,2.7397911278189886
+Indonesia,IDN,5.153
+IDA only,IDX,nan
+Isle of Man,IMN,3.31
+India,IND,nan
+Not classified,INX,nan
+Ireland,IRL,15.354
+"Iran, Islamic Rep.",IRN,12.491
+Iraq,IRQ,nan
+Iceland,ISL,7.028
+Israel,ISR,7.139
+Italy,ITA,8.359
+Jamaica,JAM,8.034
+Jordan,JOR,12.9
+Japan,JPN,4.55
+Kazakhstan,KAZ,5.39
+Kenya,KEN,nan
+Kyrgyz Republic,KGZ,7.455
+Cambodia,KHM,0.577
+Kiribati,KIR,nan
+St. Kitts and Nevis,KNA,nan
+"Korea, Rep.",KOR,2.992
+Kuwait,KWT,nan
+Latin America & Caribbean (excluding high income),LAC,6.530445269295223
+Lao PDR,LAO,nan
+Lebanon,LBN,nan
+Liberia,LBR,nan
+Libya,LBY,nan
+St. Lucia,LCA,18.86
+Latin America & Caribbean,LCN,6.5943833517671875
+Least developed countries: UN classification,LDC,nan
+Low income,LIC,nan
+Liechtenstein,LIE,nan
+Sri Lanka,LKA,4.118
+Lower middle income,LMC,nan
+Low & middle income,LMY,nan
+Lesotho,LSO,nan
+Late-demographic dividend,LTE,4.8586836883157964
+Lithuania,LTU,15.39
+Luxembourg,LUX,5.122
+Latvia,LVA,16.206
+"Macao SAR, China",MAC,2.56
+St. Martin (French part),MAF,nan
+Morocco,MAR,8.91
+Monaco,MCO,nan
+Moldova,MDA,2.677
+Madagascar,MDG,nan
+Maldives,MDV,nan
+Middle East & North Africa,MEA,11.36017070061975
+Mexico,MEX,5.175
+Marshall Islands,MHL,4.74
+Middle income,MIC,nan
+North Macedonia,MKD,31.502
+Mali,MLI,6.9
+Malta,MLT,6.388
+Myanmar,MMR,nan
+Middle East & North Africa (excluding high income),MNA,11.764038063789322
+Montenegro,MNE,19.759
+Mongolia,MNG,4.769
+Northern Mariana Islands,MNP,nan
+Mozambique,MOZ,nan
+Mauritania,MRT,nan
+Mauritius,MUS,7.447
+Malawi,MWI,1.736
+Malaysia,MYS,3.05
+North America,NAC,8.807744508068621
+Namibia,NAM,nan
+New Caledonia,NCL,nan
+Niger,NER,0.317
+Nigeria,NGA,3.77
+Nicaragua,NIC,nan
+Netherlands,NLD,4.977
+Norway,NOR,3.196
+Nepal,NPL,nan
+Nauru,NRU,22.96
+New Zealand,NZL,6.491
+OECD members,OED,8.118721992179712
+Oman,OMN,nan
+Other small states,OSS,nan
+Pakistan,PAK,0.796
+Panama,PAN,3.922
+Peru,PER,3.477
+Philippines,PHL,3.592
+Palau,PLW,nan
+Papua New Guinea,PNG,2.62
+Poland,POL,9.576
+Pre-demographic dividend,PRE,nan
+Puerto Rico,PRI,15.7
+"Korea, Dem. People's Rep.",PRK,nan
+Portugal,PRT,12.682
+Paraguay,PRY,4.67
+West Bank and Gaza,PSE,17.597
+Pacific island small states,PSS,nan
+Post-demographic dividend,PST,8.008229313393757
+French Polynesia,PYF,nan
+Qatar,QAT,0.56
+Romania,ROU,7.177
+Russian Federation,RUS,6.571
+Rwanda,RWA,nan
+South Asia,SAS,nan
+Saudi Arabia,SAU,nan
+Sudan,SDN,17.44
+Senegal,SEN,2.853
+Singapore,SGP,3.89
+Solomon Islands,SLB,nan
+Sierra Leone,SLE,nan
+El Salvador,SLV,4.297
+San Marino,SMR,5.06
+Somalia,SOM,nan
+Serbia,SRB,22.959
+Sub-Saharan Africa (excluding high income),SSA,nan
+South Sudan,SSD,nan
+Sub-Saharan Africa,SSF,nan
+Small states,SST,nan
+Sao Tome and Principe,STP,nan
+Suriname,SUR,7.54
+Slovak Republic,SVK,13.634
+Slovenia,SVN,8.166
+Sweden,SWE,7.804
+Eswatini,SWZ,nan
+Sint Maarten (Dutch part),SXM,nan
+Seychelles,SYC,4.11
+Syrian Arab Republic,SYR,nan
+Turks and Caicos Islands,TCA,nan
+Chad,TCD,nan
+East Asia & Pacific (IDA & IBRD countries),TEA,3.8750536788935297
+Europe & Central Asia (IDA & IBRD countries),TEC,8.04935616762961
+Togo,TGO,1.982
+Thailand,THA,0.66
+Tajikistan,TJK,nan
+Turkmenistan,TKM,nan
+Latin America & the Caribbean (IDA & IBRD countries),TLA,6.612826608530986
+Timor-Leste,TLS,nan
+Middle East & North Africa (IDA & IBRD countries),TMN,11.697712231366348
+Tonga,TON,nan
+South Asia (IDA & IBRD),TSA,nan
+Sub-Saharan Africa (IDA & IBRD countries),TSS,nan
+Trinidad and Tobago,TTO,3.425
+Tunisia,TUN,18.334
+Turkiye,TUR,9.789
+Tuvalu,TUV,nan
+Tanzania,TZA,3.47
+Uganda,UGA,0.882
+Ukraine,UKR,7.851
+Upper middle income,UMC,5.385060247394323
+Uruguay,URY,6.307
+United States,USA,8.949
+Uzbekistan,UZB,4.96
+St. Vincent and the Grenadines,VCT,nan
+"Venezuela, RB",VEN,6.902
+British Virgin Islands,VGB,nan
+Virgin Islands (U.S.),VIR,nan
+Viet Nam,VNM,0.999
+Vanuatu,VUT,nan
+World,WLD,5.8940367235248
+Samoa,WSM,5.68
+Kosovo,XKX,nan
+"Yemen, Rep.",YEM,nan
+South Africa,ZAF,24.639
+Zambia,ZMB,nan
+Zimbabwe,ZWE,5.368

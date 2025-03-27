@@ -1,0 +1,5 @@
+tr_files/trEDUCATION.csv
+tr_files/trGDP.csv
+tr_files/trHAPPINES.csv
+tr_files/trIMMIGRATION.csv
+tr_files/trUNEMPLOYMENT.csv

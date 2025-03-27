@@ -1,0 +1,266 @@
+Country,Code,Education expenditure
+Africa Eastern and Southern,AFE,18.46
+Afghanistan,AFG,5.15
+Africa Western and Central,AFW,15.89
+Angola,AGO,8.96
+Albania,ALB,11.11
+Andorra,AND,
+Arab World,ARB,
+United Arab Emirates,ARE,
+Argentina,ARG,15.16
+Armenia,ARM,
+American Samoa,ASM,
+Antigua and Barbuda,ATG,
+Australia,AUS,17.13
+Austria,AUT,9.8
+Azerbaijan,AZE,7.78
+Burundi,BDI,14.98
+Belgium,BEL,11.23
+Benin,BEN,20.96
+Burkina Faso,BFA,19.5
+Bangladesh,BGD,16.79
+Bulgaria,BGR,9.99
+Bahrain,BHR,8.77
+"Bahamas, The",BHS,12.36
+Bosnia and Herzegovina,BIH,
+Belarus,BLR,14.53
+Belize,BLZ,21.56
+Bermuda,BMU,
+Bolivia,BOL,18.24
+Brazil,BRA,13.64
+Barbados,BRB,
+Brunei Darussalam,BRN,9.18
+Bhutan,BTN,11.39
+Botswana,BWA,24.19
+Central African Republic,CAF,7.83
+Canada,CAN,12.71
+Central Europe and the Baltics,CEB,10.63
+Switzerland,CHE,15.34
+Channel Islands,CHI,
+Chile,CHL,17.75
+China,CHN,13.08
+Cote d'Ivoire,CIV,22.43
+Cameroon,CMR,14.87
+"Congo, Dem. Rep.",COD,
+"Congo, Rep.",COG,
+Colombia,COL,
+Comoros,COM,21.41
+Cabo Verde,CPV,15.15
+Costa Rica,CRI,23.01
+Caribbean small states,CSS,
+Cuba,CUB,
+Curacao,CUW,
+Cayman Islands,CYM,
+Cyprus,CYP,14.87
+Czechia,CZE,10.63
+Germany,DEU,9.51
+Djibouti,DJI,
+Dominica,DMA,
+Denmark,DNK,12.08
+Dominican Republic,DOM,
+Algeria,DZA,17.56
+East Asia & Pacific (excluding high income),EAP,13.9
+Early-demographic dividend,EAR,16.79
+East Asia & Pacific,EAS,15.91
+Europe & Central Asia (excluding high income),ECA,12.95
+Europe & Central Asia,ECS,11.36
+Ecuador,ECU,11.98
+"Egypt, Arab Rep.",EGY,10.95
+Euro area,EMU,11.21
+Eritrea,ERI,
+Spain,ESP,9.7
+Estonia,EST,16.26
+Ethiopia,ETH,29.67
+European Union,EUU,11.19
+Fragile and conflict affected situations,FCS,14.64
+Finland,FIN,11.98
+Fiji,FJI,15.23
+France,FRA,9.74
+Faroe Islands,FRO,
+"Micronesia, Fed. Sts.",FSM,
+Gabon,GAB,13.53
+United Kingdom,GBR,12.7
+Georgia,GEO,9.27
+Ghana,GHA,30.63
+Gibraltar,GIB,7.48
+Guinea,GIN,14.26
+"Gambia, The",GMB,17.03
+Guinea-Bissau,GNB,10.2
+Equatorial Guinea,GNQ,
+Greece,GRC,8.2
+Grenada,GRD,14.72
+Greenland,GRL,
+Guatemala,GTM,
+Guam,GUM,
+Guyana,GUY,11.82
+High income,HIC,12.12
+"Hong Kong SAR, China",HKG,17.52
+Honduras,HND,
+Heavily indebted poor countries (HIPC),HPC,16.97
+Croatia,HRV,10.47
+Haiti,HTI,
+Hungary,HUN,10.29
+IBRD only,IBD,13.77
+IDA & IBRD total,IBT,14.87
+IDA total,IDA,15.34
+IDA blend,IDB,14.87
+Indonesia,IDN,18.55
+IDA only,IDX,16.07
+Isle of Man,IMN,
+India,IND,13.56
+Not classified,INX,
+Ireland,IRL,11.19
+"Iran, Islamic Rep.",IRN,20.15
+Iraq,IRQ,
+Iceland,ISL,14.07
+Israel,ISR,16.45
+Italy,ITA,8.26
+Jamaica,JAM,18.58
+Jordan,JOR,
+Japan,JPN,8.54
+Kazakhstan,KAZ,18.1
+Kenya,KEN,
+Kyrgyz Republic,KGZ,
+Cambodia,KHM,7.34
+Kiribati,KIR,18.2
+St. Kitts and Nevis,KNA,10.65
+"Korea, Rep.",KOR,
+Kuwait,KWT,
+Latin America & Caribbean (excluding high income),LAC,16.7
+Lao PDR,LAO,8.26
+Lebanon,LBN,5.73
+Liberia,LBR,
+Libya,LBY,
+St. Lucia,LCA,13.84
+Latin America & Caribbean,LCN,15.16
+Least developed countries: UN classification,LDC,15.05
+Low income,LIC,15.34
+Liechtenstein,LIE,
+Sri Lanka,LKA,9.11
+Lower middle income,LMC,14.87
+Low & middle income,LMY,15.16
+Lesotho,LSO,21.24
+Late-demographic dividend,LTE,13.64
+Lithuania,LTU,13.13
+Luxembourg,LUX,12.07
+Latvia,LVA,14.21
+"Macao SAR, China",MAC,17.75
+St. Martin (French part),MAF,
+Morocco,MAR,
+Monaco,MCO,8.08
+Moldova,MDA,21.4
+Madagascar,MDG,19.78
+Maldives,MDV,9.85
+Middle East & North Africa,MEA,
+Mexico,MEX,18.42
+Marshall Islands,MHL,
+Middle income,MIC,15.01
+North Macedonia,MKD,
+Mali,MLI,18.26
+Malta,MLT,13.45
+Myanmar,MMR,
+Middle East & North Africa (excluding high income),MNA,
+Montenegro,MNE,
+Mongolia,MNG,13.9
+Northern Mariana Islands,MNP,
+Mozambique,MOZ,19.1
+Mauritania,MRT,13.68
+Mauritius,MUS,15.87
+Malawi,MWI,15.05
+Malaysia,MYS,20.98
+North America,NAC,14.11
+Namibia,NAM,24.4
+New Caledonia,NCL,
+Niger,NER,20.12
+Nigeria,NGA,7.95
+Nicaragua,NIC,
+Netherlands,NLD,11.68
+Norway,NOR,11.36
+Nepal,NPL,
+Nauru,NRU,
+New Zealand,NZL,14.69
+OECD members,OED,12.17
+Oman,OMN,
+Other small states,OSS,15.37
+Pakistan,PAK,10.92
+Panama,PAN,13.02
+Peru,PER,13.54
+Philippines,PHL,
+Palau,PLW,
+Papua New Guinea,PNG,
+Poland,POL,12.31
+Pre-demographic dividend,PRE,14.92
+Puerto Rico,PRI,
+"Korea, Dem. People's Rep.",PRK,25.52
+Portugal,PRT,12.25
+Paraguay,PRY,23.3
+West Bank and Gaza,PSE,
+Pacific island small states,PSS,
+Post-demographic dividend,PST,12.03
+French Polynesia,PYF,
+Qatar,QAT,13.11
+Romania,ROU,10.31
+Russian Federation,RUS,9.63
+Rwanda,RWA,15.34
+South Asia,SAS,10.92
+Saudi Arabia,SAU,
+Sudan,SDN,
+Senegal,SEN,21.09
+Singapore,SGP,20.84
+Solomon Islands,SLB,
+Sierra Leone,SLE,12.41
+El Salvador,SLV,12.53
+San Marino,SMR,
+Somalia,SOM,
+Serbia,SRB,10.18
+Sub-Saharan Africa (excluding high income),SSA,17.03
+South Sudan,SSD,3.95
+Sub-Saharan Africa,SSF,17.03
+Small states,SST,15.37
+Sao Tome and Principe,STP,11.38
+Suriname,SUR,
+Slovak Republic,SVK,10.32
+Slovenia,SVN,12.56
+Sweden,SWE,12.72
+Eswatini,SWZ,22.33
+Sint Maarten (Dutch part),SXM,
+Seychelles,SYC,12.58
+Syrian Arab Republic,SYR,
+Turks and Caicos Islands,TCA,11.7
+Chad,TCD,10.08
+East Asia & Pacific (IDA & IBRD countries),TEA,13.49
+Europe & Central Asia (IDA & IBRD countries),TEC,11.11
+Togo,TGO,16.9
+Thailand,THA,
+Tajikistan,TJK,
+Turkmenistan,TKM,
+Latin America & the Caribbean (IDA & IBRD countries),TLA,15.16
+Timor-Leste,TLS,7.65
+Middle East & North Africa (IDA & IBRD countries),TMN,
+Tonga,TON,
+South Asia (IDA & IBRD),TSA,10.92
+Sub-Saharan Africa (IDA & IBRD countries),TSS,17.03
+Trinidad and Tobago,TTO,12.12
+Tunisia,TUN,
+Turkiye,TUR,11.37
+Tuvalu,TUV,
+Tanzania,TZA,17.62
+Uganda,UGA,13.61
+Ukraine,UKR,14.64
+Upper middle income,UMC,15.16
+Uruguay,URY,15.16
+United States,USA,15.51
+Uzbekistan,UZB,25.58
+St. Vincent and the Grenadines,VCT,
+"Venezuela, RB",VEN,
+British Virgin Islands,VGB,
+Virgin Islands (U.S.),VIR,
+Viet Nam,VNM,17.81
+Vanuatu,VUT,
+World,WLD,13.63
+Samoa,WSM,11.44
+Kosovo,XKX,
+"Yemen, Rep.",YEM,
+South Africa,ZAF,18.46
+Zambia,ZMB,
+Zimbabwe,ZWE,24.1
