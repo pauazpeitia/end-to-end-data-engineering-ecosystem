@@ -18,8 +18,6 @@ def rename_columns(dataframe: pd.DataFrame, column_names: dict) -> pd.DataFrame:
     except Exception as e:
         logging.error(f"Problem renaming the columns: {e}")
 
-import pandas as pd
-
 def round_column(df: pd.DataFrame, decimals: int = 2) -> pd.DataFrame:
     try:
         df[df.select_dtypes(include='number').columns] = df.select_dtypes(include='number').round(decimals)

@@ -71,22 +71,22 @@ def insert_data(conn_params: dict, insert_query: str, data_df: pd.DataFrame) -> 
 
 class DimCountriesQueries:
     """
-    SQL queries for managing the dim_countries table.
+    SQL queries for managing the dim_countriescodes table.
     """
 
     drop_table_query = """
-    DROP TABLE IF EXISTS dim_countries;
+    DROP TABLE IF EXISTS dim_countriescodes;
     """
 
     create_table_query = """
-    CREATE TABLE dim_countries (
+    CREATE TABLE dim_countriescodes (
         country_code CHAR(3) PRIMARY KEY,
-        country_name VARCHAR(255) NOT NULL,
+        country_name VARCHAR(255) NOT NULL
     );
     """
 
     insert_query = """
-    INSERT INTO dim_countries (country_name, country_code)
+    INSERT INTO dim_countriescodes (country_name, country_code)
     VALUES (%s, %s);
     """
 

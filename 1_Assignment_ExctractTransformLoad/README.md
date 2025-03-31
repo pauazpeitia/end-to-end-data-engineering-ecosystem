@@ -51,7 +51,7 @@ We will extract **five different datasets** to prepare in the data warehouse for
 ---
 
 ### 2. Transform
-We apply **seven different transformations** across the datasets: 
+We apply **nine different transformations** across the datasets: 
 - **Join**
 - **Drop**
 - **Sort**
@@ -79,11 +79,11 @@ We apply **seven different transformations** across the datasets:
 - **Transform Happiness dataset**
   - Uses **sorting**, **rename**, and **round** transformations.
   ```sh
-  python transform_scripts/transform_happines.py ex_files/HAPPINESS.csv tr_files/trHAPPINESS.csv
+  python transform_scripts/transform_happines.py ex_files/HAPPINES.csv tr_files/trHAPPINES.csv
   ```
 
 - **Join all transformed datasets**
-  - Uses **drop** and **join** transformations to create the fact table.
+  - Uses **drop**, **normalize** and **join** transformations to create the fact table.
   ```sh
   python transform_scripts/transform_joinall.py tr_files/all.txt res_files/joined_facttable.csv
   ```
@@ -93,7 +93,6 @@ We apply **seven different transformations** across the datasets:
   ```sh
   python transform_scripts/transform_dimtable.py tr_files/trGDP.csv res_files/joined_facttable.csv res_files/dimtable.csv
   ```
-
 ---
 
 ### 3. Load
@@ -101,12 +100,12 @@ Two different load scripts are used:
 
 - **Load Dimension Table (`dimtable.csv`)** (row-by-row method)
   ```sh
-  python load_scripts/load_dim.py
+  python load_scripts/load_dim.py config_file.csv res_files/dimtable.csv
   ```
 
 - **Load Fact Table (`joined_facttable.csv`)** (bulk method)
   ```sh
-  python load_scripts/load_facttable.py
+  python load_scripts/load_fact.py config_file.csv res_files/joined_facttable.csv
   ```
 
 ---

@@ -73,8 +73,8 @@ class FactCountriesQueries:
     CREATE TABLE fact_countries (
         country_code CHAR(3) PRIMARY KEY,
         education_expenditure FLOAT,
-        gdp FLOAT NOT NULL,
-        happiness_score FLOAT NOT NULL,
+        gdp FLOAT,
+        happiness_score FLOAT,
         percentage_of_immigrants FLOAT,
         unemployment_rate FLOAT
     );
