@@ -13,10 +13,6 @@ To run this project, you'll need:
 
 You can install these dependencies with:
 
-```bash
-pip install -r requirements.txt
-```
-
 ### Installation Instructions
 
 1. **Install the required libraries**:
