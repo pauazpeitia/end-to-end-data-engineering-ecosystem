@@ -1,0 +1,72 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ndbi: <https://ksi.mff.cuni.cz/~koupil/232-NDBI046/resources> .
+@prefix ns1: <https://www.w3.org/TR/vcard-rdf/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ndbi:Catalog a dcat:Catalog ;
+    dcterms:publisher ndbi:Publisher ;
+    dcterms:title "Pau Azpeitia Data Catalog for NDBI046"@en ;
+    dcat:dataset ndbi:CountriesDataset .
+
+ndbi:CountriesDB a dcat:Distribution ;
+    dcterms:description "Access via PostgreSQL database. Connection details available in credentials.txt"@en ;
+    dcterms:format "PostgreSQL" ;
+    dcterms:title "Socioekonomické ukazatele (HDP, štěstí, nezaměstnanost, imigrace, výdaje na vzdělávání) hlavních zemí světa."@cs,
+        "Database Distribution of 'Socio-economic indicators (GDP, happiness, unemployment, immigration, education expenditure) for major countries worldwide."@en ;
+    dcat:accessURL <postgresql://webik.ms.mff.cuni.cz:5432> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sql> .
+
+ndbi:CountriesDataset a dcat:Dataset ;
+    dcterms:accessRights "Public" ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/distribution/frequency/annual> ;
+    dcterms:creator ndbi:PauAzpeitia ;
+    dcterms:issued "2025-04-16T12:16:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2025-04-16T10:18:00"^^xsd:dateTime ;
+    dcterms:publisher ndbi:PauAzpeitia ;
+    dcterms:spatial <http://publications.europa.eu/resource/authority/territory/WLD> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:endDate "2025-04-16"^^xsd:date ;
+            dcat:startDate "2025-04-13"^^xsd:date ] ;
+    dcterms:title "PInformace o HDP, míře štěstí, míře nezaměstnanosti a míře imigrace nejvýznamnějších zemí světa."@cs,
+        "Information on GDP, happiness rate, unemployment rate, education expenditure, and immigration rate of the most relevant countries in the world."@en ;
+    dcat:contactPoint [ a ns1:Organization ;
+            ns1:fn "Student"@en ;
+            ns1:hasEmail <mailto:pau.apa.azpeitia@gmail.com> ] ;
+    dcat:distribution ndbi:CountriesDB,
+        ndbi:CountriesTTL ;
+    dcat:keyword "code"@en,
+        "education"@en,
+        "gdp"@en,
+        "happines"@en,
+        "immigration"@en,
+        "unemployment"@en ;
+    dcat:theme <http://eurovoc.europa.eu/2811>,
+        <http://eurovoc.europa.eu/2831>,
+        <http://eurovoc.europa.eu/3216>,
+        <http://eurovoc.europa.eu/5259>,
+        <http://eurovoc.europa.eu/5974> ;
+    prov:wasGeneratedBy <https://gitlab.mff.cuni.cz/azpeitip/ndbi046/-/blob/master/3_Assignment_DataCube/cube_structure.py> .
+
+ndbi:CountriesTTL a dcat:Distribution ;
+    dcterms:title "Socioekonomické ukazatele (HDP, štěstí, nezaměstnanost, imigrace, výdaje na vzdělávání) hlavních zemí světa."@cs,
+        "Database Distribution of 'Socio-economic indicators (GDP, happiness, unemployment, immigration, education expenditure) for major countries worldwide."@en ;
+    dcat:accessURL <https://gitlab.mff.cuni.cz/azpeitip/ndbi046/-/blob/master/3_Assignment_DataCube/countries_cube.ttl> ;
+    dcat:byteSize "228439"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://gitlab.mff.cuni.cz/azpeitip/ndbi046/-/blob/master/3_Assignment_DataCube/countries_cube.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+ndbi:Publisher a foaf:Organization ;
+    rdfs:label "Matematicko-fyzikální fakulta, Karlova univerzita"@cs,
+        "Faculty of Mathematics and Physics, Charles University in Prague"@en ;
+    foaf:homepage "https://www.mff.cuni.cz/"^^xsd:anyURI .
+
+ndbi:PauAzpeitia a foaf:Person ;
+    foaf:givenName "Pau Azpeitia"@es ;
+    foaf:homepage "https://github.com/pauazpeitia"^^xsd:anyURI ;
+    foaf:mbox <mailto:mailto:pau.apa.azpeitia@gmail.com> .
+
