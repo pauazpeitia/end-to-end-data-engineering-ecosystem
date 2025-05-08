@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Catalog Resources</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #eef1f5;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #1a237e;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin: 18px 0;
+            padding: 12px 16px;
+            border-left: 4px solid #1a237e;
+            background: #f4f6fa;
+            border-radius: 6px;
+            transition: background 0.2s ease;
+        }
+
+        li:hover {
+            background: #e8ecf3;
+        }
+
+        a {
+            text-decoration: none;
+            color: #0d47a1;
+            font-size: 16px;
+            display: block;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .note {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Data Catalog Resources</h1>
+        <ul>
+            <li><a href="7.mycert.crt" target="_blank">Signed Certificate (certificate.crt)</a></li>
+            <li><a href="7.datacatalog_descriptionfile.ttl" target="_blank">Data Catalog Description</a></li>
+            <li><a href="9.data-catalog.sha256.sign" target="_blank">Digital Signature (SHA-256)</a></li>
+            <li><a href="10.joined_facttable.csv" target="_blank">CSV Dataset</a></li>
+            <li><a href="11.countries_cube.ttl" target="_blank">Data Cube (TTL format)</a></li>
+        </ul>
+        <div class="note">
+            All files are part of the final data catalog submission for NDBI046.
+        </div>
+    </div>
+</body>
+</html>
