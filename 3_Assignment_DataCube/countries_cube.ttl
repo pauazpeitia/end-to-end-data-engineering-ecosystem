@@ -1,843 +1,813 @@
-@prefix countries: <http://example.org/cube/countries/> .
-@prefix ns1: <http://example.org/cube/countries/measure/> .
-@prefix ns2: <http://example.org/cube/countries/dimension/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://example.org/cube/countries/dimension/> .
+@prefix ns2: <http://example.org/cube/countries/measure/> .
 @prefix qb: <http://purl.org/linked-data/cube#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#> .
 @prefix sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://example.org/cube/countries/obs/AFG_0> a qb:Observation ;
-    ns2:country_code "AFG" ;
-    ns2:gdp 0.43 ;
-    ns1:happiness "2.52"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ALB_1> a qb:Observation ;
-    ns2:country_code "ALB" ;
-    ns2:gdp 2.55 ;
-    ns1:happiness "5.12"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ARE_2> a qb:Observation ;
-    ns2:country_code "ARE" ;
-    ns2:gdp 6.22 ;
-    ns1:happiness "6.56"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ARG_3> a qb:Observation ;
-    ns2:country_code "ARG" ;
-    ns2:gdp 6.0 ;
-    ns1:happiness "5.93"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ARM_4> a qb:Observation ;
-    ns2:country_code "ARM" ;
-    ns2:gdp 4.7 ;
-    ns1:happiness "5.28"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/AUS_5> a qb:Observation ;
-    ns2:country_code "AUS" ;
-    ns2:gdp 2.41 ;
-    ns1:happiness "7.18"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/AUT_6> a qb:Observation ;
-    ns2:country_code "AUT" ;
-    ns2:gdp 2.93 ;
-    ns1:happiness "7.27"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/AZE_7> a qb:Observation ;
-    ns2:country_code "AZE" ;
-    ns2:gdp 0.1 ;
-    ns1:happiness "5.17"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BDI_8> a qb:Observation ;
-    ns2:country_code "BDI" ;
-    ns2:gdp 4.03 ;
-    ns1:happiness "3.78"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BEL_9> a qb:Observation ;
-    ns2:country_code "BEL" ;
-    ns2:gdp 1.93 ;
-    ns1:happiness "6.83"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BEN_10> a qb:Observation ;
-    ns2:country_code "BEN" ;
-    ns2:gdp 2.96 ;
-    ns1:happiness "5.04"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BFA_11> a qb:Observation ;
-    ns2:country_code "BFA" ;
-    ns2:gdp 6.62 ;
-    ns1:happiness "4.83"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BGD_12> a qb:Observation ;
-    ns2:country_code "BGD" ;
-    ns2:gdp 6.46 ;
-    ns1:happiness "5.03"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BGR_13> a qb:Observation ;
-    ns2:country_code "BGR" ;
-    ns2:gdp 2.09 ;
-    ns1:happiness "5.27"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BHR_14> a qb:Observation ;
-    ns2:country_code "BHR" ;
-    ns2:gdp 1.93 ;
-    ns1:happiness "6.65"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BLR_15> a qb:Observation ;
-    ns2:country_code "BLR" ;
-    ns2:gdp 5.55 ;
-    ns1:happiness "5.53"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BOL_16> a qb:Observation ;
-    ns2:country_code "BOL" ;
-    ns2:gdp 5.2 ;
-    ns1:happiness "5.72"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BRA_17> a qb:Observation ;
-    ns2:country_code "BRA" ;
-    ns2:gdp 3.97 ;
-    ns1:happiness "6.33"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/BWA_18> a qb:Observation ;
-    ns2:country_code "BWA" ;
-    ns2:gdp 6.84 ;
-    ns1:happiness "3.47"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CAN_19> a qb:Observation ;
-    ns2:country_code "CAN" ;
-    ns2:gdp 3.14 ;
-    ns1:happiness "7.1"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CHE_20> a qb:Observation ;
-    ns2:country_code "CHE" ;
-    ns2:gdp 1.81 ;
-    ns1:happiness "7.57"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CHL_21> a qb:Observation ;
-    ns2:country_code "CHL" ;
-    ns2:gdp 6.22 ;
-    ns1:happiness "6.17"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CHN_22> a qb:Observation ;
-    ns2:country_code "CHN" ;
-    ns2:gdp 9.55 ;
-    ns1:happiness "5.34"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CMR_23> a qb:Observation ;
-    ns2:country_code "CMR" ;
-    ns2:gdp 3.38 ;
-    ns1:happiness "5.14"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/COL_24> a qb:Observation ;
-    ns2:country_code "COL" ;
-    ns2:gdp 6.95 ;
-    ns1:happiness "6.01"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/COM_25> a qb:Observation ;
-    ns2:country_code "COM" ;
-    ns2:gdp 4.14 ;
-    ns1:happiness "4.29"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CRI_26> a qb:Observation ;
-    ns2:country_code "CRI" ;
-    ns2:gdp 4.4 ;
-    ns1:happiness "7.07"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/CYP_27> a qb:Observation ;
-    ns2:country_code "CYP" ;
-    ns2:gdp 0.42 ;
-    ns1:happiness "6.22"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/DEU_28> a qb:Observation ;
-    ns2:country_code "DEU" ;
-    ns2:gdp 3.76 ;
-    ns1:happiness "7.16"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/DNK_29> a qb:Observation ;
-    ns2:country_code "DNK" ;
-    ns2:gdp 1.31 ;
-    ns1:happiness "7.62"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/DOM_30> a qb:Observation ;
-    ns2:country_code "DOM" ;
-    ns2:gdp 3.13 ;
-    ns1:happiness "5.54"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/DZA_31> a qb:Observation ;
-    ns2:country_code "DZA" ;
-    ns2:gdp 3.0 ;
-    ns1:happiness "4.89"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ECU_32> a qb:Observation ;
-    ns2:country_code "ECU" ;
-    ns2:gdp 8.48 ;
-    ns1:happiness "5.76"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ESP_33> a qb:Observation ;
-    ns2:country_code "ESP" ;
-    ns2:gdp -0.64 ;
-    ns1:happiness "6.49"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/EST_34> a qb:Observation ;
-    ns2:country_code "EST" ;
-    ns2:gdp 7.61 ;
-    ns1:happiness "6.19"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ETH_35> a qb:Observation ;
-    ns2:country_code "ETH" ;
-    ns2:gdp 11.18 ;
-    ns1:happiness "4.28"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/FIN_36> a qb:Observation ;
-    ns2:country_code "FIN" ;
-    ns2:gdp 2.39 ;
-    ns1:happiness "7.84"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/FRA_37> a qb:Observation ;
-    ns2:country_code "FRA" ;
-    ns2:gdp 2.44 ;
-    ns1:happiness "6.69"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GAB_38> a qb:Observation ;
-    ns2:country_code "GAB" ;
-    ns2:gdp 7.09 ;
-    ns1:happiness "4.85"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GBR_39> a qb:Observation ;
-    ns2:country_code "GBR" ;
-    ns2:gdp 1.14 ;
-    ns1:happiness "7.06"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GEO_40> a qb:Observation ;
-    ns2:country_code "GEO" ;
-    ns2:gdp 7.93 ;
-    ns1:happiness "4.89"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GHA_41> a qb:Observation ;
-    ns2:country_code "GHA" ;
-    ns2:gdp 14.05 ;
-    ns1:happiness "5.09"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GIN_42> a qb:Observation ;
-    ns2:country_code "GIN" ;
-    ns2:gdp 5.61 ;
-    ns1:happiness "4.98"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GRC_43> a qb:Observation ;
-    ns2:country_code "GRC" ;
-    ns2:gdp -9.88 ;
-    ns1:happiness "5.72"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/GTM_44> a qb:Observation ;
-    ns2:country_code "GTM" ;
-    ns2:gdp 4.16 ;
-    ns1:happiness "6.44"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/HND_45> a qb:Observation ;
-    ns2:country_code "HND" ;
-    ns2:gdp 3.84 ;
-    ns1:happiness "5.92"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/HRV_46> a qb:Observation ;
-    ns2:country_code "HRV" ;
-    ns2:gdp -0.1 ;
-    ns1:happiness "5.88"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/HTI_47> a qb:Observation ;
-    ns2:country_code "HTI" ;
-    ns2:gdp 5.1 ;
-    ns1:happiness "3.62"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/HUN_48> a qb:Observation ;
-    ns2:country_code "HUN" ;
-    ns2:gdp 1.87 ;
-    ns1:happiness "5.99"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/IDN_49> a qb:Observation ;
-    ns2:country_code "IDN" ;
-    ns2:gdp 6.17 ;
-    ns1:happiness "5.34"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/IND_50> a qb:Observation ;
-    ns2:country_code "IND" ;
-    ns2:gdp 5.24 ;
-    ns1:happiness "3.82"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/IRL_51> a qb:Observation ;
-    ns2:country_code "IRL" ;
-    ns2:gdp 1.65 ;
-    ns1:happiness "7.08"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/IRQ_52> a qb:Observation ;
-    ns2:country_code "IRQ" ;
-    ns2:gdp 7.55 ;
-    ns1:happiness "4.85"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ISL_53> a qb:Observation ;
-    ns2:country_code "ISL" ;
-    ns2:gdp 1.85 ;
-    ns1:happiness "7.55"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ISR_54> a qb:Observation ;
-    ns2:country_code "ISR" ;
-    ns2:gdp 5.56 ;
-    ns1:happiness "7.16"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ITA_55> a qb:Observation ;
-    ns2:country_code "ITA" ;
-    ns2:gdp 0.7 ;
-    ns1:happiness "6.48"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/JAM_56> a qb:Observation ;
-    ns2:country_code "JAM" ;
-    ns2:gdp 1.73 ;
-    ns1:happiness "6.31"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/JOR_57> a qb:Observation ;
-    ns2:country_code "JOR" ;
-    ns2:gdp 2.74 ;
-    ns1:happiness "4.39"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/JPN_58> a qb:Observation ;
-    ns2:country_code "JPN" ;
-    ns2:gdp 0.02 ;
-    ns1:happiness "5.94"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/KAZ_59> a qb:Observation ;
-    ns2:country_code "KAZ" ;
-    ns2:gdp 7.4 ;
-    ns1:happiness "6.15"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/KEN_60> a qb:Observation ;
-    ns2:country_code "KEN" ;
-    ns2:gdp 5.12 ;
-    ns1:happiness "4.61"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/KHM_61> a qb:Observation ;
-    ns2:country_code "KHM" ;
-    ns2:gdp 7.29 ;
-    ns1:happiness "4.83"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/KWT_62> a qb:Observation ;
-    ns2:country_code "KWT" ;
-    ns2:gdp 9.63 ;
-    ns1:happiness "6.11"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LBN_63> a qb:Observation ;
-    ns2:country_code "LBN" ;
-    ns2:gdp 0.87 ;
-    ns1:happiness "4.58"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LBR_64> a qb:Observation ;
-    ns2:country_code "LBR" ;
-    ns2:gdp 8.2 ;
-    ns1:happiness "4.62"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LBY_65> a qb:Observation ;
-    ns2:country_code "LBY" ;
-    ns2:gdp -50.34 ;
-    ns1:happiness "5.41"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LKA_66> a qb:Observation ;
-    ns2:country_code "LKA" ;
-    ns2:gdp 8.67 ;
-    ns1:happiness "4.32"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LSO_67> a qb:Observation ;
-    ns2:country_code "LSO" ;
-    ns2:gdp 4.62 ;
-    ns1:happiness "3.51"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LTU_68> a qb:Observation ;
-    ns2:country_code "LTU" ;
-    ns2:gdp 6.32 ;
-    ns1:happiness "6.26"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LUX_69> a qb:Observation ;
-    ns2:country_code "LUX" ;
-    ns2:gdp 1.04 ;
-    ns1:happiness "7.32"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/LVA_70> a qb:Observation ;
-    ns2:country_code "LVA" ;
-    ns2:gdp 3.04 ;
-    ns1:happiness "6.03"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MAR_71> a qb:Observation ;
-    ns2:country_code "MAR" ;
-    ns2:gdp 5.52 ;
-    ns1:happiness "4.92"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MDG_72> a qb:Observation ;
-    ns2:country_code "MDG" ;
-    ns2:gdp 1.58 ;
-    ns1:happiness "4.21"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MEX_73> a qb:Observation ;
-    ns2:country_code "MEX" ;
-    ns2:gdp 3.44 ;
-    ns1:happiness "6.32"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MKD_74> a qb:Observation ;
-    ns2:country_code "MKD" ;
-    ns2:gdp 2.34 ;
-    ns1:happiness "5.1"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MLI_75> a qb:Observation ;
-    ns2:country_code "MLI" ;
-    ns2:gdp 3.21 ;
-    ns1:happiness "4.72"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MLT_76> a qb:Observation ;
-    ns2:country_code "MLT" ;
-    ns2:gdp 0.99 ;
-    ns1:happiness "6.6"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MMR_77> a qb:Observation ;
-    ns2:country_code "MMR" ;
-    ns2:gdp 5.59 ;
-    ns1:happiness "4.43"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MNE_78> a qb:Observation ;
-    ns2:country_code "MNE" ;
-    ns2:gdp 3.23 ;
-    ns1:happiness "5.58"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MNG_79> a qb:Observation ;
-    ns2:country_code "MNG" ;
-    ns2:gdp 17.29 ;
-    ns1:happiness "5.68"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MOZ_80> a qb:Observation ;
-    ns2:country_code "MOZ" ;
-    ns2:gdp 7.13 ;
-    ns1:happiness "4.79"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MRT_81> a qb:Observation ;
-    ns2:country_code "MRT" ;
-    ns2:gdp 4.17 ;
-    ns1:happiness "4.23"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MUS_82> a qb:Observation ;
-    ns2:country_code "MUS" ;
-    ns2:gdp 4.08 ;
-    ns1:happiness "6.05"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MWI_83> a qb:Observation ;
-    ns2:country_code "MWI" ;
-    ns2:gdp 4.93 ;
-    ns1:happiness "3.6"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/MYS_84> a qb:Observation ;
-    ns2:country_code "MYS" ;
-    ns2:gdp 5.29 ;
-    ns1:happiness "5.38"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NAM_85> a qb:Observation ;
-    ns2:country_code "NAM" ;
-    ns2:gdp 5.09 ;
-    ns1:happiness "4.57"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NER_86> a qb:Observation ;
-    ns2:country_code "NER" ;
-    ns2:gdp 2.36 ;
-    ns1:happiness "5.07"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NGA_87> a qb:Observation ;
-    ns2:country_code "NGA" ;
-    ns2:gdp 5.31 ;
-    ns1:happiness "4.76"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NIC_88> a qb:Observation ;
-    ns2:country_code "NIC" ;
-    ns2:gdp 6.32 ;
-    ns1:happiness "5.97"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NLD_89> a qb:Observation ;
-    ns2:country_code "NLD" ;
-    ns2:gdp 1.77 ;
-    ns1:happiness "7.46"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NOR_90> a qb:Observation ;
-    ns2:country_code "NOR" ;
-    ns2:gdp 1.11 ;
-    ns1:happiness "7.39"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NPL_91> a qb:Observation ;
-    ns2:country_code "NPL" ;
-    ns2:gdp 3.42 ;
-    ns1:happiness "5.27"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/NZL_92> a qb:Observation ;
-    ns2:country_code "NZL" ;
-    ns2:gdp 2.24 ;
-    ns1:happiness "7.28"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PAK_93> a qb:Observation ;
-    ns2:country_code "PAK" ;
-    ns2:gdp 2.68 ;
-    ns1:happiness "4.93"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PAN_94> a qb:Observation ;
-    ns2:country_code "PAN" ;
-    ns2:gdp 11.91 ;
-    ns1:happiness "6.18"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PER_95> a qb:Observation ;
-    ns2:country_code "PER" ;
-    ns2:gdp 6.33 ;
-    ns1:happiness "5.84"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PHL_96> a qb:Observation ;
-    ns2:country_code "PHL" ;
-    ns2:gdp 3.86 ;
-    ns1:happiness "5.88"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/POL_97> a qb:Observation ;
-    ns2:country_code "POL" ;
-    ns2:gdp 5.26 ;
-    ns1:happiness "6.17"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PRT_98> a qb:Observation ;
-    ns2:country_code "PRT" ;
-    ns2:gdp -1.71 ;
-    ns1:happiness "5.93"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/PRY_99> a qb:Observation ;
-    ns2:country_code "PRY" ;
-    ns2:gdp 4.29 ;
-    ns1:happiness "5.65"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ROU_100> a qb:Observation ;
-    ns2:country_code "ROU" ;
-    ns2:gdp 4.5 ;
-    ns1:happiness "6.14"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/RWA_101> a qb:Observation ;
-    ns2:country_code "RWA" ;
-    ns2:gdp 7.96 ;
-    ns1:happiness "3.42"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SAU_102> a qb:Observation ;
-    ns2:country_code "SAU" ;
-    ns2:gdp 10.99 ;
-    ns1:happiness "6.49"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SEN_103> a qb:Observation ;
-    ns2:country_code "SEN" ;
-    ns2:gdp 1.33 ;
-    ns1:happiness "5.13"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SGP_104> a qb:Observation ;
-    ns2:country_code "SGP" ;
-    ns2:gdp 6.21 ;
-    ns1:happiness "6.38"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SLE_105> a qb:Observation ;
-    ns2:country_code "SLE" ;
-    ns2:gdp 6.01 ;
-    ns1:happiness "3.85"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SLV_106> a qb:Observation ;
-    ns2:country_code "SLV" ;
-    ns2:gdp 3.77 ;
-    ns1:happiness "6.06"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SRB_107> a qb:Observation ;
-    ns2:country_code "SRB" ;
-    ns2:gdp 0.05 ;
-    ns1:happiness "6.08"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SVN_108> a qb:Observation ;
-    ns2:country_code "SVN" ;
-    ns2:gdp 0.66 ;
-    ns1:happiness "6.46"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SWE_109> a qb:Observation ;
-    ns2:country_code "SWE" ;
-    ns2:gdp 3.16 ;
-    ns1:happiness "7.36"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/SWZ_110> a qb:Observation ;
-    ns2:country_code "SWZ" ;
-    ns2:gdp 2.25 ;
-    ns1:happiness "4.31"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/TCD_111> a qb:Observation ;
-    ns2:country_code "TCD" ;
-    ns2:gdp 0.08 ;
-    ns1:happiness "4.36"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/TGO_112> a qb:Observation ;
-    ns2:country_code "TGO" ;
-    ns2:gdp 5.82 ;
-    ns1:happiness "4.11"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/THA_113> a qb:Observation ;
-    ns2:country_code "THA" ;
-    ns2:gdp 0.84 ;
-    ns1:happiness "5.98"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/TJK_114> a qb:Observation ;
-    ns2:country_code "TJK" ;
-    ns2:gdp 7.4 ;
-    ns1:happiness "5.47"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/TKM_115> a qb:Observation ;
-    ns2:country_code "TKM" ;
-    ns2:gdp 14.7 ;
-    ns1:happiness "5.07"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/TUN_116> a qb:Observation ;
-    ns2:country_code "TUN" ;
-    ns2:gdp -2.05 ;
-    ns1:happiness "4.6"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/UGA_117> a qb:Observation ;
-    ns2:country_code "UGA" ;
-    ns2:gdp 9.39 ;
-    ns1:happiness "4.64"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/UKR_118> a qb:Observation ;
-    ns2:country_code "UKR" ;
-    ns2:gdp 5.45 ;
-    ns1:happiness "4.88"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/URY_119> a qb:Observation ;
-    ns2:country_code "URY" ;
-    ns2:gdp 5.16 ;
-    ns1:happiness "6.43"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/UZB_120> a qb:Observation ;
-    ns2:country_code "UZB" ;
-    ns2:gdp 7.53 ;
-    ns1:happiness "6.18"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ZAF_121> a qb:Observation ;
-    ns2:country_code "ZAF" ;
-    ns2:gdp 3.17 ;
-    ns1:happiness "4.96"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ZMB_122> a qb:Observation ;
-    ns2:country_code "ZMB" ;
-    ns2:gdp 5.57 ;
-    ns1:happiness "4.07"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/obs/ZWE_123> a qb:Observation ;
-    ns2:country_code "ZWE" ;
-    ns2:gdp 14.62 ;
-    ns1:happiness "3.14"^^xsd:float ;
-    qb:dataSet countries:dataset .
-
-<http://example.org/cube/countries/slice/gdp_over_5> a qb:Slice ;
-    rdfs:label "Countries with GDP > 5"@en ;
-    qb:observation <http://example.org/cube/countries/obs/slice_gdp_ARE_0>,
-        <http://example.org/cube/countries/obs/slice_gdp_ARG_1>,
-        <http://example.org/cube/countries/obs/slice_gdp_BFA_2>,
-        <http://example.org/cube/countries/obs/slice_gdp_BGD_3>,
-        <http://example.org/cube/countries/obs/slice_gdp_BLR_4>,
-        <http://example.org/cube/countries/obs/slice_gdp_BOL_5>,
-        <http://example.org/cube/countries/obs/slice_gdp_BWA_6>,
-        <http://example.org/cube/countries/obs/slice_gdp_CHL_7>,
-        <http://example.org/cube/countries/obs/slice_gdp_CHN_8>,
-        <http://example.org/cube/countries/obs/slice_gdp_COL_9>,
-        <http://example.org/cube/countries/obs/slice_gdp_ECU_10>,
-        <http://example.org/cube/countries/obs/slice_gdp_EST_11>,
-        <http://example.org/cube/countries/obs/slice_gdp_ETH_12>,
-        <http://example.org/cube/countries/obs/slice_gdp_GAB_13>,
-        <http://example.org/cube/countries/obs/slice_gdp_GEO_14>,
-        <http://example.org/cube/countries/obs/slice_gdp_GHA_15>,
-        <http://example.org/cube/countries/obs/slice_gdp_GIN_16>,
-        <http://example.org/cube/countries/obs/slice_gdp_HTI_17>,
-        <http://example.org/cube/countries/obs/slice_gdp_IDN_18>,
-        <http://example.org/cube/countries/obs/slice_gdp_IND_19>,
-        <http://example.org/cube/countries/obs/slice_gdp_IRQ_20>,
-        <http://example.org/cube/countries/obs/slice_gdp_ISR_21>,
-        <http://example.org/cube/countries/obs/slice_gdp_KAZ_22>,
-        <http://example.org/cube/countries/obs/slice_gdp_KEN_23>,
-        <http://example.org/cube/countries/obs/slice_gdp_KHM_24>,
-        <http://example.org/cube/countries/obs/slice_gdp_KWT_25>,
-        <http://example.org/cube/countries/obs/slice_gdp_LBR_26>,
-        <http://example.org/cube/countries/obs/slice_gdp_LKA_27>,
-        <http://example.org/cube/countries/obs/slice_gdp_LTU_28>,
-        <http://example.org/cube/countries/obs/slice_gdp_MAR_29>,
-        <http://example.org/cube/countries/obs/slice_gdp_MMR_30>,
-        <http://example.org/cube/countries/obs/slice_gdp_MNG_31>,
-        <http://example.org/cube/countries/obs/slice_gdp_MOZ_32>,
-        <http://example.org/cube/countries/obs/slice_gdp_MYS_33>,
-        <http://example.org/cube/countries/obs/slice_gdp_NAM_34>,
-        <http://example.org/cube/countries/obs/slice_gdp_NGA_35>,
-        <http://example.org/cube/countries/obs/slice_gdp_NIC_36>,
-        <http://example.org/cube/countries/obs/slice_gdp_PAN_37>,
-        <http://example.org/cube/countries/obs/slice_gdp_PER_38>,
-        <http://example.org/cube/countries/obs/slice_gdp_POL_39>,
-        <http://example.org/cube/countries/obs/slice_gdp_RWA_40>,
-        <http://example.org/cube/countries/obs/slice_gdp_SAU_41>,
-        <http://example.org/cube/countries/obs/slice_gdp_SGP_42>,
-        <http://example.org/cube/countries/obs/slice_gdp_SLE_43>,
-        <http://example.org/cube/countries/obs/slice_gdp_TGO_44>,
-        <http://example.org/cube/countries/obs/slice_gdp_TJK_45>,
-        <http://example.org/cube/countries/obs/slice_gdp_TKM_46>,
-        <http://example.org/cube/countries/obs/slice_gdp_UGA_47>,
-        <http://example.org/cube/countries/obs/slice_gdp_UKR_48>,
-        <http://example.org/cube/countries/obs/slice_gdp_URY_49>,
-        <http://example.org/cube/countries/obs/slice_gdp_UZB_50>,
-        <http://example.org/cube/countries/obs/slice_gdp_ZMB_51>,
-        <http://example.org/cube/countries/obs/slice_gdp_ZWE_52> ;
-    qb:sliceStructure <http://example.org/cube/countries/sliceStructure/gdp> .
-
-<http://example.org/cube/countries/cs/country> qb:dimension ns2:country_code .
-
-<http://example.org/cube/countries/cs/gdp> qb:dimension ns2:gdp .
-
-<http://example.org/cube/countries/cs/happiness> qb:measure ns1:happiness .
-
-ns2:country_code a qb:DimensionProperty ;
-    rdfs:label "Country Code"@en ;
+<http://example.org/cube/countries/concept/econ/medium> a skos:Concept ;
+    skos:inScheme <http://example.org/cube/countries/concept-scheme/economic-status> ;
+    skos:prefLabel "Medium"@en .
+
+<http://example.org/cube/countries/obs/AFG> a qb:Observation ;
+    ns1:country "AFG" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "2.52"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ALB> a qb:Observation ;
+    ns1:country "ALB" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.12"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ARE> a qb:Observation ;
+    ns1:country "ARE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.56"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ARG> a qb:Observation ;
+    ns1:country "ARG" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.93"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ARM> a qb:Observation ;
+    ns1:country "ARM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.28"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/AUS> a qb:Observation ;
+    ns1:country "AUS" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.18"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/AUT> a qb:Observation ;
+    ns1:country "AUT" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.27"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/AZE> a qb:Observation ;
+    ns1:country "AZE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.17"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BDI> a qb:Observation ;
+    ns1:country "BDI" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.78"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BEL> a qb:Observation ;
+    ns1:country "BEL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.83"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BEN> a qb:Observation ;
+    ns1:country "BEN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.04"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BFA> a qb:Observation ;
+    ns1:country "BFA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.83"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BGD> a qb:Observation ;
+    ns1:country "BGD" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.03"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BGR> a qb:Observation ;
+    ns1:country "BGR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.27"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BHR> a qb:Observation ;
+    ns1:country "BHR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.65"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BLR> a qb:Observation ;
+    ns1:country "BLR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.53"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BOL> a qb:Observation ;
+    ns1:country "BOL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.72"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BRA> a qb:Observation ;
+    ns1:country "BRA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.33"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/BWA> a qb:Observation ;
+    ns1:country "BWA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.47"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CAN> a qb:Observation ;
+    ns1:country "CAN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.1"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CHE> a qb:Observation ;
+    ns1:country "CHE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.57"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CHL> a qb:Observation ;
+    ns1:country "CHL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.17"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CHN> a qb:Observation ;
+    ns1:country "CHN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.34"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CMR> a qb:Observation ;
+    ns1:country "CMR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.14"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/COL> a qb:Observation ;
+    ns1:country "COL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.01"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/COM> a qb:Observation ;
+    ns1:country "COM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.29"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CRI> a qb:Observation ;
+    ns1:country "CRI" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.07"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/CYP> a qb:Observation ;
+    ns1:country "CYP" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.22"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/DEU> a qb:Observation ;
+    ns1:country "DEU" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.16"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/DNK> a qb:Observation ;
+    ns1:country "DNK" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.62"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/DOM> a qb:Observation ;
+    ns1:country "DOM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.54"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/DZA> a qb:Observation ;
+    ns1:country "DZA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.89"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ECU> a qb:Observation ;
+    ns1:country "ECU" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.76"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ESP> a qb:Observation ;
+    ns1:country "ESP" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.49"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/EST> a qb:Observation ;
+    ns1:country "EST" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.19"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ETH> a qb:Observation ;
+    ns1:country "ETH" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.28"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/FIN> a qb:Observation ;
+    ns1:country "FIN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.84"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/FRA> a qb:Observation ;
+    ns1:country "FRA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.69"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GAB> a qb:Observation ;
+    ns1:country "GAB" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.85"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GBR> a qb:Observation ;
+    ns1:country "GBR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.06"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GEO> a qb:Observation ;
+    ns1:country "GEO" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.89"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GHA> a qb:Observation ;
+    ns1:country "GHA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.09"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GIN> a qb:Observation ;
+    ns1:country "GIN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.98"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GRC> a qb:Observation ;
+    ns1:country "GRC" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.72"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/GTM> a qb:Observation ;
+    ns1:country "GTM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.44"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/HND> a qb:Observation ;
+    ns1:country "HND" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.92"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/HRV> a qb:Observation ;
+    ns1:country "HRV" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.88"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/HTI> a qb:Observation ;
+    ns1:country "HTI" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.62"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/HUN> a qb:Observation ;
+    ns1:country "HUN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.99"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/IDN> a qb:Observation ;
+    ns1:country "IDN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.34"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/IND> a qb:Observation ;
+    ns1:country "IND" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.82"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/IRL> a qb:Observation ;
+    ns1:country "IRL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.08"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/IRQ> a qb:Observation ;
+    ns1:country "IRQ" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.85"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ISL> a qb:Observation ;
+    ns1:country "ISL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.55"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ISR> a qb:Observation ;
+    ns1:country "ISR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.16"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ITA> a qb:Observation ;
+    ns1:country "ITA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.48"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/JAM> a qb:Observation ;
+    ns1:country "JAM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.31"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/JOR> a qb:Observation ;
+    ns1:country "JOR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.39"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/JPN> a qb:Observation ;
+    ns1:country "JPN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.94"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/KAZ> a qb:Observation ;
+    ns1:country "KAZ" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.15"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/KEN> a qb:Observation ;
+    ns1:country "KEN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.61"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/KHM> a qb:Observation ;
+    ns1:country "KHM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.83"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/KWT> a qb:Observation ;
+    ns1:country "KWT" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.11"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LBN> a qb:Observation ;
+    ns1:country "LBN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.58"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LBR> a qb:Observation ;
+    ns1:country "LBR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.62"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LBY> a qb:Observation ;
+    ns1:country "LBY" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.41"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LKA> a qb:Observation ;
+    ns1:country "LKA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.32"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LSO> a qb:Observation ;
+    ns1:country "LSO" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.51"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LTU> a qb:Observation ;
+    ns1:country "LTU" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.26"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LUX> a qb:Observation ;
+    ns1:country "LUX" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.32"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/LVA> a qb:Observation ;
+    ns1:country "LVA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.03"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MAR> a qb:Observation ;
+    ns1:country "MAR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.92"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MDG> a qb:Observation ;
+    ns1:country "MDG" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.21"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MEX> a qb:Observation ;
+    ns1:country "MEX" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.32"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MKD> a qb:Observation ;
+    ns1:country "MKD" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.1"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MLI> a qb:Observation ;
+    ns1:country "MLI" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.72"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MLT> a qb:Observation ;
+    ns1:country "MLT" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.6"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MMR> a qb:Observation ;
+    ns1:country "MMR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.43"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MNE> a qb:Observation ;
+    ns1:country "MNE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.58"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MNG> a qb:Observation ;
+    ns1:country "MNG" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.68"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MOZ> a qb:Observation ;
+    ns1:country "MOZ" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.79"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MRT> a qb:Observation ;
+    ns1:country "MRT" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.23"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MUS> a qb:Observation ;
+    ns1:country "MUS" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.05"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MWI> a qb:Observation ;
+    ns1:country "MWI" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.6"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/MYS> a qb:Observation ;
+    ns1:country "MYS" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.38"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NAM> a qb:Observation ;
+    ns1:country "NAM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.57"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NER> a qb:Observation ;
+    ns1:country "NER" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.07"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NGA> a qb:Observation ;
+    ns1:country "NGA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.76"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NIC> a qb:Observation ;
+    ns1:country "NIC" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.97"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NLD> a qb:Observation ;
+    ns1:country "NLD" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.46"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NOR> a qb:Observation ;
+    ns1:country "NOR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.39"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NPL> a qb:Observation ;
+    ns1:country "NPL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.27"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/NZL> a qb:Observation ;
+    ns1:country "NZL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.28"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PAK> a qb:Observation ;
+    ns1:country "PAK" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.93"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PAN> a qb:Observation ;
+    ns1:country "PAN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.18"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PER> a qb:Observation ;
+    ns1:country "PER" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.84"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PHL> a qb:Observation ;
+    ns1:country "PHL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.88"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/POL> a qb:Observation ;
+    ns1:country "POL" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.17"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PRT> a qb:Observation ;
+    ns1:country "PRT" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.93"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/PRY> a qb:Observation ;
+    ns1:country "PRY" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.65"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ROU> a qb:Observation ;
+    ns1:country "ROU" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.14"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/RWA> a qb:Observation ;
+    ns1:country "RWA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.42"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SAU> a qb:Observation ;
+    ns1:country "SAU" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.49"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SEN> a qb:Observation ;
+    ns1:country "SEN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.13"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SGP> a qb:Observation ;
+    ns1:country "SGP" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.38"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SLE> a qb:Observation ;
+    ns1:country "SLE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.85"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SLV> a qb:Observation ;
+    ns1:country "SLV" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.06"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SRB> a qb:Observation ;
+    ns1:country "SRB" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.08"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SVN> a qb:Observation ;
+    ns1:country "SVN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.46"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SWE> a qb:Observation ;
+    ns1:country "SWE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "7.36"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/SWZ> a qb:Observation ;
+    ns1:country "SWZ" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.31"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/TCD> a qb:Observation ;
+    ns1:country "TCD" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.36"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/TGO> a qb:Observation ;
+    ns1:country "TGO" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.11"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/THA> a qb:Observation ;
+    ns1:country "THA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.98"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/TJK> a qb:Observation ;
+    ns1:country "TJK" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.47"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/TKM> a qb:Observation ;
+    ns1:country "TKM" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "5.07"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/TUN> a qb:Observation ;
+    ns1:country "TUN" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.6"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/UGA> a qb:Observation ;
+    ns1:country "UGA" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.64"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/UKR> a qb:Observation ;
+    ns1:country "UKR" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.88"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/URY> a qb:Observation ;
+    ns1:country "URY" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.43"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/UZB> a qb:Observation ;
+    ns1:country "UZB" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "6.18"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ZAF> a qb:Observation ;
+    ns1:country "ZAF" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.96"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ZMB> a qb:Observation ;
+    ns1:country "ZMB" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "4.07"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/obs/ZWE> a qb:Observation ;
+    ns1:country "ZWE" ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/low> ;
+    ns2:happiness "3.14"^^xsd:float ;
+    qb:dataSet <http://example.org/cube/countries/dataset/countries> .
+
+<http://example.org/cube/countries/component/country> qb:componentProperty ns1:country ;
+    qb:dimension ns1:country .
+
+<http://example.org/cube/countries/component/economic> qb:componentProperty ns1:economic_status ;
+    qb:dimension ns1:economic_status .
+
+<http://example.org/cube/countries/component/happiness> qb:componentProperty ns2:happiness ;
+    qb:measure ns2:happiness .
+
+<http://example.org/cube/countries/concept/econ/high> a skos:Concept ;
+    skos:inScheme <http://example.org/cube/countries/concept-scheme/economic-status> ;
+    skos:prefLabel "High"@en .
+
+<http://example.org/cube/countries/dsd/countries> a qb:DataStructureDefinition ;
+    qb:component <http://example.org/cube/countries/component/country>,
+        <http://example.org/cube/countries/component/economic>,
+        <http://example.org/cube/countries/component/happiness> ;
+    qb:sliceKey <http://example.org/cube/countries/sliceKey/byEconomicStatus> .
+
+<http://example.org/cube/countries/slice/highIncome> a qb:Slice ;
+    ns1:economic_status <http://example.org/cube/countries/concept/econ/high> ;
+    qb:sliceStructure <http://example.org/cube/countries/sliceKey/byEconomicStatus> .
+
+ns1:country a qb:DimensionProperty ;
+    rdfs:label "Country"@en ;
     rdfs:range xsd:string ;
-    skos:prefLabel "Country Code"@en .
+    rdfs:subPropertyOf sdmx-dimension:refArea .
 
-countries:dsd a qb:DataStructureDefinition ;
-    qb:component <http://example.org/cube/countries/cs/country>,
-        <http://example.org/cube/countries/cs/gdp>,
-        <http://example.org/cube/countries/cs/happiness> .
-
-ns1:happiness a qb:MeasureProperty ;
+ns2:happiness a qb:MeasureProperty ;
     rdfs:label "Happiness Score"@en ;
-    rdfs:subPropertyOf sdmx-measure:obsValue ;
-    skos:prefLabel "Happiness Score"@en .
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf sdmx-measure:obsValue .
 
-<http://example.org/cube/countries/sliceStructure/gdp> a qb:SliceKey ;
-    qb:componentProperty ns2:gdp .
+<http://example.org/cube/countries/sliceKey/byEconomicStatus> a qb:SliceKey ;
+    qb:componentProperty ns1:economic_status .
 
-ns2:gdp a qb:DimensionProperty ;
-    rdfs:label "GDP (in trillions USD)"@en ;
-    rdfs:range xsd:decimal ;
-    skos:prefLabel "GDP"@en .
+ns1:economic_status a qb:DimensionProperty ;
+    rdfs:label "Economic Status"@en ;
+    rdfs:range <http://example.org/cube/countries/concept-scheme/economic-status> ;
+    rdfs:subPropertyOf sdmx-dimension:economicActivity .
 
-countries:dataset a qb:DataSet ;
-    rdfs:label "Countries Data Cube"@en ;
-    qb:structure countries:dsd .
+<http://example.org/cube/countries/concept-scheme/economic-status> a skos:ConceptScheme ;
+    rdfs:label "Economic Status Scheme"@en .
+
+<http://example.org/cube/countries/concept/econ/low> a skos:Concept ;
+    skos:inScheme <http://example.org/cube/countries/concept-scheme/economic-status> ;
+    skos:prefLabel "Low"@en .
+
+<http://example.org/cube/countries/dataset/countries> a qb:DataSet ;
+    rdfs:label "Countries Dataset"@en ;
+    dct:language "en" ;
+    dct:publisher "Student Example" ;
+    qb:slice <http://example.org/cube/countries/slice/highIncome> ;
+    qb:structure <http://example.org/cube/countries/dsd/countries> .
 

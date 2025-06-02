@@ -100,7 +100,7 @@ After running the validation script, you will see one of the following outputs:
 If the cube is valid:
 
 ```text
-Well-formed data cube.
+INFO: PASSED
 ```
 
 If there are violations, a list of issues will be printed, e.g.:
@@ -109,6 +109,7 @@ If there are violations, a list of issues will be printed, e.g.:
 Data cube validation failed:
 - IC-1: An observation is missing qb:dataSet
 - IC-2: A DataSet is missing qb:structure
+...
 ```
 
 
