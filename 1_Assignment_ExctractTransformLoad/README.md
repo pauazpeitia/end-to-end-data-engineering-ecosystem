@@ -1,4 +1,4 @@
-# Homework Assignment 1
+# Extract, Transform, Load
 
 ## Requirements
 - **Python package:** `xlrd` and all in the presented `requirements.txt`
@@ -37,7 +37,7 @@ We will extract **five different datasets** to prepare in the data warehouse for
 - **Happiness**  
   Extracts a happiness dataset from Kaggle and saves it as a CSV file.  
   ```sh
-  python extract_scripts/extract_happines.py "URL_HERE" ex_files/HAPPINESS.csv
+  python extract_scripts/extract_happines.py "https://www.kaggle.com/datasets/anas123siddiqui/happiness-index-data/download?datasetVersionNumber=1" ex_files/HAPPINESS.csv
   ```
 
 - **Immigration (Web Scraping)**  
